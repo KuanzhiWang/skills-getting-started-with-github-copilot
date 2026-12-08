@@ -142,3 +142,37 @@ footer {
   padding: 20px;
   color: #666;
 }
+
+.participants {
+  margin-top: 10px;
+}
+
+.participants-list {
+  list-style: none;
+  margin-top: 6px;
+}
+
+.participants-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 0;
+  border-top: 1px solid #e0e0e0;
+  font-size: 14px;
+}
+
+.unregister-btn {
+  background-color: #c62828;
+  padding: 4px 8px;
+  font-size: 12px;
+}
+
+.unregister-btn:hover {
+  background-color: #b71c1c;
+}
+
+.no-participants {
+  color: #666;
+  font-style: italic;
+}
